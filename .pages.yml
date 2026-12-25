@@ -1,0 +1,44 @@
+media:
+  input: images
+  output: images
+content:
+  - name: home
+    label: Home Page
+    type: file
+    path: content/home.json
+    fields:
+      - name: title
+        type: string
+      - name: welcome
+        type: text
+      - name: heroImage
+        type: image
+      - name: heroAlt
+        type: string
+      - name: footer
+        type: text
+  - name: about
+    label: About Page
+    type: file
+    path: content/about.json
+    fields:
+      - name: title
+        type: string
+      - name: body
+        type: text
+      - name: footer
+        type: text
+  - name: announcements
+    label: Announcements
+    type: file
+    path: content/announcements.json
+    list: true
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: message
+        type: text
+      - name: published
+        type: boolean
