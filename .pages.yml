@@ -26,6 +26,11 @@ content:
         type: string
       - name: body
         type: text
+      - name: websiteURL
+        label: Website URL
+        type: string
+        pattern: 'https?://.+'
+        required: false
       - name: footer
         type: text
   - name: announcements
