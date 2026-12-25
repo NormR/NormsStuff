@@ -9,6 +9,7 @@
     "title": "Monthly community meeting",
     "date": "2027-01-15",
     "message": "Join us for our monthly meeting. More details will be posted here.",
-    "published": true
+    "published": true,
+    "footer": "© 2026 Norm's Stuff. All rights reserved."
   }
 ]
