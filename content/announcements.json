@@ -16,7 +16,6 @@
     "title": "Test item",
     "date": "2027-01-18",
     "message": "This is for a test of ordering of a list.  Would like this first.",
-    "published": false,
-    "footer": "@ Norm's Stuff."
+    "published": true
   }
 ]
